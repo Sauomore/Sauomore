@@ -2,17 +2,7 @@
 
 > 独立开发者。做小工具、Web 应用和研究性的东西。
 > Independent developer. Small tools, web apps, and a few research-shaped things.
-
----
-
-## 🔬 正在做的事
-
-**[dsh-hsh64](https://github.com/Sauomore/dsh-hsh64)** — DeepSeek Harness 插件。长对话被压缩之后，被遮掉的原文编码成本机 64 位词指纹索引，对话里只留一行指针，需要时按偏移把原句取回来。
-
-`npm i dsh-hsh64` · 一个 based on [Cabinet_hsh64](https://github.com/Sauomore/Cabinet_hsh64) 的 dsh 插件
-
-**[Cabinet_BNN](https://github.com/Sauomore/Cabinet_BNN)** / **[Cabinet](https://github.com/Sauomore/Cabinet)** — 给每个词一个 64 位语义指纹：分层语义哈希（HSH）的研究与实现，从 Python 原型到 Rust 落地。
-
+> 
 ---
 
 ## 🛠 主要项目总览
@@ -43,4 +33,4 @@
 ## 📬 联系
 
 - 🌐 个人站点：https://sauomore.cn
-- 📮 个人邮箱：1928258545@qq.com
+
