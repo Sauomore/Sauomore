@@ -1,0 +1,11 @@
+# Local scratch files and one-off scripts (never commit)
+_tmp*
+_scratch_*
+scratch/
+_*.py
+*.tmp
+*.bak
+*.orig
+*.log
+.DS_Store
+Thumbs.db
