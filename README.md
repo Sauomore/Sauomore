@@ -1,24 +1,24 @@
-# Hello，welcome to Sauomore's GitHub page 🎆
+# Hello, welcome to Sauomore's GitHub page 🎆
 
-> 独立开发者。做小工具、Web 应用和研究性的东西。
+**English** | [中文](README.zh.md)
+
 > Independent developer. Small tools, web apps, and a few research-shaped things.
-> 
+
 ---
 
-## 🛠 主要项目总览
+## 🛠 Selected projects
 
-| 项目 | 是什么 | 主要语言 |
+| Project | What it is | Main language |
 |---|---|---|
-| [dsh-hsh64](https://github.com/Sauomore/dsh-hsh64) | 压缩后仍可检索的上下文索引插件 | JavaScript |
-| [Cabinet_BNN](https://github.com/Sauomore/Cabinet_BNN) | 词的权重能不能被生成？HSH 研究 | Python |
-| [Cabinet](https://github.com/Sauomore/Cabinet) | 分层语义哈希（HSH）实现 | Rust |
-| [Deepseek-APP](https://github.com/Sauomore/Deepseek-APP) | 非官方 DeepSeek 手机客户端 | TypeScript |
-| [hakimi-codex](https://github.com/Sauomore/hakimi-codex) | 现代化 AI 代码助手 CLI | Python |
-| [MindMath_Studio](https://github.com/Sauomore/MindMath_Studio) | 数学题求解与可视化 | Python |
+| [dsh-hsh64](https://github.com/Sauomore/dsh-hsh64) | Context-index plugin that keeps compacted history searchable | JavaScript |
+| [Cabinet_BNN](https://github.com/Sauomore/Cabinet_BNN) | Can a token's weights be generated? HSH research | Python |
+| [CARA-Attention](https://github.com/Sauomore/CARA-Attention) | Code-Addressed Retrieval Attention: causal attention with token-code keys instead of learned key projections | Python |
+| [hakimi-codex](https://github.com/Sauomore/hakimi-codex) | Modern AI coding assistant CLI | Python |
+| [MindMath_Studio](https://github.com/Sauomore/MindMath_Studio) | Math problem solving and visualization | Python |
 
 ---
 
-## 🧰 技术栈
+## 🧰 Tech stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
@@ -30,7 +30,6 @@
 
 ---
 
-## 📬 联系
+## 📬 Contact
 
-- 🌐 个人站点：https://sauomore.cn
-
+- 🌐 Personal site: https://sauomore.cn
