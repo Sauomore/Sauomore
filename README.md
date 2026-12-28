@@ -1,7 +1,5 @@
 <p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2600&pause=1400&color=004085&vCenter=true&width=820&lines=Hello%2C+welcome+to+Sauomore%27s+GitHub+page" alt="Hello, welcome to Sauomore's GitHub page" />
-  <br/>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2600&pause=1400&color=00E5FF&vCenter=true&width=820&lines=Build+in+the+open.+Change+the+world+by+default." alt="Build in the open. Change the world by default." />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2600&pause=1400&color=00E5FF&vCenter=true&width=820&lines=Hello%2C+welcome+to+Sauomore%27s+GitHub+page%3BBuild+in+the+open.+Change+the+world+by+default." alt="Hello, welcome to Sauomore's GitHub page. Build in the open. Change the world by default." />
 </p>
 
 **English** | [中文](README.zh.md)
