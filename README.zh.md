@@ -1,4 +1,8 @@
-# Hello，welcome to Sauomore's GitHub page 🎆
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2600&pause=1400&color=004085&vCenter=true&width=820&lines=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%AC%A2%E8%BF%8E%E6%9D%A5%E5%88%B0+Sauomore+%E7%9A%84+GitHub+%E4%B8%BB%E9%A1%B5" alt="你好，欢迎来到 Sauomore 的 GitHub 主页" />
+  <br/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2600&pause=1400&color=00E5FF&vCenter=true&width=820&lines=%E5%9C%A8%E5%BC%80%E6%BA%90%E4%B8%AD%E6%9E%84%E5%BB%BA%EF%BC%8C%E8%AE%A9%E6%94%B9%E5%8F%98%E4%B8%96%E7%95%8C%E6%88%90%E4%B8%BA%E9%BB%98%E8%AE%A4%E3%80%82" alt="在开源中构建，让改变世界成为默认。" />
+</p>
 
 **中文** | [English](README.md)
 
