@@ -3,6 +3,8 @@
 </p>
 
 **中文** | [English](README.md)
+---
+![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sauomore&theme=default)
 
 > 独立开发者。做小工具、Web 应用和研究性的东西。
 ---
