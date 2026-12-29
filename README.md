@@ -3,11 +3,11 @@
 </p>
 
 **English** | [中文](README.zh.md)
+---
+![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sauomore&theme=default)
 
 > Independent developer. Small tools, web apps, and a few research-shaped things.
 
----
-![](https://komarev.com/ghpvc/?username=Sauomore)
 ---
 
 ## 🛠 Selected projects
