@@ -7,6 +7,8 @@
 > Independent developer. Small tools, web apps, and a few research-shaped things.
 
 ---
+![](https://komarev.com/ghpvc/?username=Sauomore)
+---
 
 ## 🛠 Selected projects
 
