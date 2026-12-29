@@ -5,7 +5,8 @@
 **中文** | [English](README.md)
 
 > 独立开发者。做小工具、Web 应用和研究性的东西。
-
+---
+![](https://komarev.com/ghpvc/?username=Sauomore)
 ---
 
 ## 🛠 主要项目总览
